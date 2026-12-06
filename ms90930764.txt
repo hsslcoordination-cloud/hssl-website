@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Verifieringsfil för domänägarskap för Microsoft 365 – placera i webbplatsens rot",
+  "Domain": "hsslsolutions.se",
+  "Id": "09aac4c9-f40b-46c6-92f6-c9b83af0e944"
+}
