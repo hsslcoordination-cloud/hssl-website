@@ -578,7 +578,8 @@ body {
   }
 
   .navbar.nav-open .nav-content {
-    max-height: 400px;
+    max-height: calc(100vh - 104.65px);
+    overflow-y: auto;
     opacity: 1;
     padding: 30px 20px;
   }
@@ -861,4 +862,28 @@ body {
   .dropdown-item:hover {
     opacity: 0.8;
   }
+}
+
+/* Integritetskryssrutan: annars vinner .project-form label (versaler, block) */
+.project-form label.checkbox-row {
+  display: flex;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.form-note { font-size: 12px; color: #6b7280; margin-bottom: 8px; }
+.form-note a { color: #123e6b; text-decoration: underline; }
+.footer-bottom a { color: inherit; margin-left: 12px; }
+
+/* Motto under bottom logo */
+.cta-desc[lang="en"] {
+  font-size: 18.8px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-indent: 3px; /* balances the trailing letter spacing so it stays centred */
+}
+@media (max-width: 420px) {
+  .cta-desc[lang="en"] { font-size: 4.2vw; letter-spacing: 0.12em; text-indent: 0.12em; }
 }
