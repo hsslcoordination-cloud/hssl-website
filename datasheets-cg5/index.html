@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Product datasheets</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #1b1f24;
+    --muted: #5d6673;
+    --line: #e2e5ea;
+    --accent: #c0392b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --card: #1c2026;
+      --text: #eceff3;
+      --muted: #9aa3af;
+      --line: #2c323a;
+      --accent: #e5604f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 16px 64px;
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  p.sub { margin: 0 0 28px; color: var(--muted); }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  a.file {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    color: inherit;
+    text-decoration: none;
+    transition: border-color .15s, transform .15s;
+  }
+  a.file:hover, a.file:focus-visible {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+    outline: none;
+  }
+  .badge {
+    flex: none;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    color: #fff;
+    background: var(--accent);
+    border-radius: 5px;
+    padding: 4px 7px;
+  }
+  .name { flex: 1; min-width: 0; }
+  .name strong { display: block; font-weight: 600; }
+  .name span { display: block; color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
+  .dl { flex: none; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Product datasheets</h1>
+  <p class="sub">Click a file to open the PDF. Use your browser to save a copy.</p>
+
+  <ul>
+    <li>
+      <a class="file" href="04_Molykote_1000_Datasheet.pdf" target="_blank" rel="noopener">
+        <span class="badge">PDF</span>
+        <span class="name"><strong>Molykote 1000</strong><span>04_Molykote_1000_Datasheet.pdf</span></span>
+        <span class="dl">Open</span>
+      </a>
+    </li>
+    <li>
+      <a class="file" href="05_Electrolube_HTC_Datasheet.pdf" target="_blank" rel="noopener">
+        <span class="badge">PDF</span>
+        <span class="name"><strong>Electrolube HTC</strong><span>05_Electrolube_HTC_Datasheet.pdf</span></span>
+        <span class="dl">Open</span>
+      </a>
+    </li>
+    <li>
+      <a class="file" href="07_Fuchs_Vaseline_Datasheet.pdf" target="_blank" rel="noopener">
+        <span class="badge">PDF</span>
+        <span class="name"><strong>Fuchs Vaseline</strong><span>07_Fuchs_Vaseline_Datasheet.pdf</span></span>
+        <span class="dl">Open</span>
+      </a>
+    </li>
+    <li>
+      <a class="file" href="08_Momentive_Silicon%20Oil_SF1154_Datasheet.pdf" target="_blank" rel="noopener">
+        <span class="badge">PDF</span>
+        <span class="name"><strong>Momentive Silicone Oil SF1154</strong><span>08_Momentive_Silicon Oil_SF1154_Datasheet.pdf</span></span>
+        <span class="dl">Open</span>
+      </a>
+    </li>
+    <li>
+      <a class="file" href="114_RS_Air_Duster_Datasheet.pdf" target="_blank" rel="noopener">
+        <span class="badge">PDF</span>
+        <span class="name"><strong>RS Air Duster</strong><span>114_RS_Air_Duster_Datasheet.pdf</span></span>
+        <span class="dl">Open</span>
+      </a>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
